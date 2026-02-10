@@ -4,7 +4,7 @@ This repository implements an end-to-end pipeline for automated situational anal
   
 It ingests data from multiple sources, filters it by time and context (country), organizes content into themes (or discovers topics), retrieves the most relevant information, and generates structured summaries suitable for dashboards, reports, or briefings. Automation configured through Databricks `Jobs`.
 
-##### File descriptions
+#### File descriptions
 `config.py` - Central configuration file. 
 * Time windows and filtering parameters.
 * Must be updated before running the pipeline!
@@ -37,7 +37,7 @@ It ingests data from multiple sources, filters it by time and context (country),
 * Useful when analytical categories are not known in advance.
 * Can replace or complement 2_categorize.py.
 
-##### Use cases
+#### Use cases
 Automated situational awareness  
 Crisis and humanitarian analysis  
 Policy and operational briefings  
